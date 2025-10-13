@@ -38,7 +38,7 @@ const Hero = () => {
           />
 
           <p className='text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl'>
-            Hi, I'm Daniyal, a Next.js Developer based in Lahore
+            Hi, I&apos;m Daniyal, a Next.js Developer based in Lahore
           </p>
 
           <a href="#about">
