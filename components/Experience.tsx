@@ -1,21 +1,28 @@
-import { workExperience } from '@/data'
-import React from 'react'
-import { Button } from './ui/moving-border'
+import React from "react";
+
+import { workExperience } from "@/data";
+import { Button } from "./ui/moving-border";
 
 const Experience = () => {
   return (
-    <div className='py-20'>
-      <h1 className='text-4xl font-bold text-center justify-center mb-10 '>
-        My
-        <span className='text-purple'> work experience</span>
+    <div className="py-20 w-full">
+      <h1 className="font-bold text-4xl md:text-5xl text-center">
+        My <span className="text-purple">work experience</span>
       </h1>
-      <div className='w-full mt-12 lg:grid-cols-4 grid-cols-1 gap-10'>
+
+      <div className="w-full mt-12 grid lg:grid-cols-4 grid-cols-1 gap-10">
         {workExperience.map((card) => (
           <Button
             key={card.id}
-            duration={Math.floor(Math.random() * (10000) + 10000)}
+            duration={Math.floor(Math.random() * 10000) + 10000}
             borderRadius="1.75rem"
-            className='flex text-white border-neutral-200 dark:border-slate-800'
+            style={{
+              background: "rgb(4,7,29)",
+              backgroundColor:
+                "linear-gradient(90deg, rgba(4,7,29,1) 0%, rgba(12,14,35,1) 100%)",
+              borderRadius: `calc(1.75rem* 0.96)`,
+            }}
+            className="flex-1 text-black dark:text-white border-neutral-200 dark:border-slate-800"
           >
             <div className='flex lg:flex-row flex-col lg:items-center p-3 py-6 md:p-5 lg:p-10 gap-2'>
               <img src={card.thumbnail} alt={card.thumbnail} className='lg:w-32 md:w-20 w-16' />
