@@ -1,7 +1,7 @@
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
-  { name: "Testimonials", link: "#testimonials" },
+  { name: "Skills", link: "#skills" },
   { name: "Contact", link: "#contact" },
 ];
 
@@ -199,6 +199,57 @@ export const workExperience = [
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
   },
+];
+
+export const skills = [
+  {
+    id: 1,
+    title: "React Development",
+    desc: "Building modern user interfaces with React",
+    className: "md:col-span-2",
+    thumbnail: "/re.svg",
+    technologies: ["React", "JSX", "Hooks", "Context API", "React Router"]
+  },
+  {
+    id: 2,
+    title: "Next.js Development",
+    desc: "Full-stack React framework for production",
+    className: "md:col-span-2",
+    thumbnail: "/next.svg",
+    technologies: ["Next.js", "SSR", "SSG", "API Routes", "App Router"]
+  },
+  {
+    id: 3,
+    title: "TypeScript",
+    desc: "Type-safe JavaScript development",
+    className: "md:col-span-2",
+    thumbnail: "/ts.svg",
+    technologies: ["TypeScript", "Interfaces", "Generics", "Type Guards", "Decorators"]
+  },
+  {
+    id: 4,
+    title: "CSS & Styling",
+    desc: "Modern styling with Tailwind CSS and CSS-in-JS",
+    className: "md:col-span-2",
+    thumbnail: "/tail.svg",
+    technologies: ["Tailwind CSS", "CSS Modules", "Styled Components", "SCSS", "PostCSS"]
+  },
+  {
+    id: 5,
+    title: "State Management",
+    desc: "Managing application state efficiently",
+    className: "md:col-span-2",
+    thumbnail: "/re.svg",
+    technologies: ["Redux", "Zustand", "Context API", "React Query", "SWR"]
+  },
+  // {
+  //   id: 6,
+  //   title: "Frontend Animation",
+  //   desc: "Creating smooth animations and interactions",
+  //   className: "md:col-span-2",
+  //   thumbnail: "/fm.svg",
+  //   technologies: ["Framer Motion", "GSAP", "CSS Animations", "Lottie", "React Spring"]
+  // },
 ];
 
 export const socialMedia = [
