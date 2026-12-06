@@ -35,7 +35,7 @@ export const profile = {
   },
   links: {
     github: "https://github.com/idaniyaal07",
-    linkedin: "https://www.linkedin.com/in/daniyal-safdar-813b97423/",
+    linkedin: "https://www.linkedin.com/in/daniyal-safdar/",
   },
 } as const;
 
