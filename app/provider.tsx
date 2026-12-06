@@ -1,8 +1,11 @@
 "use client";
 
-import * as React from "react";
-import { ThemeProvider as NextThemesProvider, ThemeProviderProps } from "next-themes";
+import { MotionConfig } from "motion/react";
 
-export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
-  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;
+/**
+ * App-wide client providers. MotionConfig makes every Motion animation honour the
+ * visitor's reduced-motion setting.
+ */
+export function Providers({ children }: { children: React.ReactNode }) {
+  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }

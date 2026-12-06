@@ -1,0 +1,76 @@
+.browser {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid rgb(18 23 34 / 0.1);
+  background: var(--surface);
+  box-shadow: var(--shadow-frame);
+}
+
+.chrome {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 30px;
+  padding: 0 12px;
+  border-bottom: 1px solid rgb(18 23 34 / 0.08);
+  background: linear-gradient(to bottom, #fbfcfd, #f2f4f7);
+}
+
+.dots {
+  display: inline-flex;
+  gap: 6px;
+  flex: none;
+}
+
+.dots i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d5dae2;
+}
+
+.address {
+  flex: 1;
+  min-width: 0;
+  max-width: 260px;
+  margin-inline: auto;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: rgb(18 23 34 / 0.05);
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.screen {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  background: var(--paper-2);
+}
+
+.image {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.phone {
+  padding: 6px;
+  border-radius: 26px;
+  background: #0f141f;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.06) inset,
+    0 24px 50px -18px rgb(18 23 34 / 0.45);
+}
+
+.phoneScreen {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 390 / 800;
+  border-radius: 20px;
+  background: var(--paper-2);
+}

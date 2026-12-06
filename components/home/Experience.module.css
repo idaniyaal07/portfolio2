@@ -1,0 +1,161 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+
+.grid > :first-child {
+  position: sticky;
+  top: calc(var(--nav-h) + 48px);
+}
+
+.timeline {
+  position: relative;
+  padding-left: 40px;
+}
+
+.entries {
+  display: grid;
+  gap: 18px;
+}
+
+.track {
+  position: absolute;
+  left: 11px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--rule);
+  overflow: hidden;
+}
+
+.trackFill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, var(--merge), #3fb68b);
+  transform-origin: top;
+}
+
+.entry {
+  position: relative;
+  padding: 24px 26px;
+  border-radius: var(--radius-l);
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  transition:
+    border-color 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out);
+}
+
+.entry:hover {
+  border-color: var(--rule-strong);
+  box-shadow: var(--shadow-soft);
+}
+
+.entry[data-kind="education"] {
+  background: transparent;
+  border-style: dashed;
+}
+
+.node {
+  position: absolute;
+  left: -37px;
+  top: 30px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--merge);
+  background: var(--paper);
+  box-shadow: 0 0 0 5px var(--paper);
+}
+
+.entry[data-kind="work"]:first-of-type .node {
+  background: var(--merge);
+}
+
+.entryHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+
+.role {
+  font-size: var(--step-2);
+  font-variation-settings: "wdth" 88;
+  letter-spacing: -0.02em;
+}
+
+.period {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-variant-numeric: tabular-nums;
+}
+
+.org {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.detail {
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.points {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--ink-2);
+}
+
+.points li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--merge);
+}
+
+@media (max-width: 979px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid > :first-child {
+    position: static;
+  }
+}
+
+@media (max-width: 520px) {
+  .timeline {
+    padding-left: 28px;
+  }
+
+  .track {
+    left: 6px;
+  }
+
+  .node {
+    left: -29px;
+  }
+
+  .entry {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,225 @@
+.page {
+  padding-top: calc(var(--nav-h) + clamp(48px, 7vw, 96px));
+}
+
+.header {
+  display: grid;
+  justify-items: start;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+  padding: 6px 12px 6px 8px;
+  margin-left: -8px;
+  border-radius: 999px;
+  color: var(--ink-2);
+  font-size: var(--step--1);
+  font-weight: 500;
+  transition:
+    background-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out);
+}
+
+.back svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.back:hover {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+
+.back:hover svg {
+  transform: translateX(-3px);
+}
+
+.title {
+  font-size: clamp(3rem, 1.6rem + 6vw, 7rem);
+  font-variation-settings: "wdth" 80;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+
+.tagline {
+  margin-top: 14px;
+  color: var(--ink-2);
+  font-size: var(--step-2);
+  line-height: 1.3;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 88px);
+  width: 100%;
+  margin-top: clamp(32px, 5vw, 56px);
+  padding-top: clamp(24px, 3vw, 36px);
+  border-top: 1px solid var(--rule);
+}
+
+.summary {
+  max-width: 36em;
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+
+.meta {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.meta > div {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 14px;
+}
+
+.meta dt {
+  padding-top: 3px;
+  color: var(--ink-3);
+  font-size: var(--step--1);
+}
+
+.meta dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: clamp(28px, 4vw, 40px);
+}
+
+.media {
+  margin-top: clamp(48px, 7vw, 88px);
+}
+
+.note {
+  margin-top: 14px;
+  color: var(--ink-3);
+  font-size: var(--step--1);
+}
+
+/* ---------------------------------------------------------------- content */
+
+.content {
+  display: grid;
+  gap: clamp(40px, 6vw, 72px);
+  margin-top: clamp(56px, 8vw, 112px);
+}
+
+.block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 16px clamp(28px, 6vw, 88px);
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+
+.blockTitle {
+  font-size: var(--step-3);
+  font-variation-settings: "wdth" 86;
+  letter-spacing: -0.03em;
+}
+
+.items {
+  display: grid;
+  gap: 18px;
+  counter-reset: item;
+}
+
+.items li {
+  position: relative;
+  max-width: 40em;
+  padding-left: 26px;
+  color: var(--ink-2);
+  font-size: var(--step-1);
+  line-height: 1.55;
+}
+
+.items li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 10px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--merge);
+}
+
+.items code {
+  padding: 1px 4px;
+  border-radius: 6px;
+  background: var(--paper-2);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  font-variation-settings: "wdth" 88;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------ next project */
+
+.nextWrap {
+  margin-top: clamp(80px, 10vw, 140px);
+}
+
+.next {
+  display: grid;
+  gap: 6px;
+  padding: clamp(28px, 4vw, 48px);
+  border-radius: var(--radius-l);
+  border: 1px solid var(--rule);
+  background:
+    radial-gradient(36rem 18rem at 100% 0%, rgb(14 122 85 / 0.12), transparent 70%),
+    var(--surface);
+  transition:
+    border-color 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out);
+}
+
+.next:hover {
+  border-color: var(--ink);
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-2px);
+}
+
+.nextLabel {
+  color: var(--ink-3);
+  font-size: var(--step--1);
+}
+
+.nextTitle {
+  font-size: var(--step-4);
+  font-weight: 600;
+  font-variation-settings: "wdth" 84;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.nextTagline {
+  color: var(--ink-2);
+}
+
+@media (max-width: 879px) {
+  .intro,
+  .block {
+    grid-template-columns: 1fr;
+  }
+}
